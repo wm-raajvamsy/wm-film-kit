@@ -1,0 +1,895 @@
+{
+ "title": "New Preview v8",
+ "total": 211.87,
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "formats": {
+  "16x9": [
+   1920,
+   1080
+  ],
+  "9x16": [
+   1080,
+   1920
+  ]
+ },
+ "voice": {
+  "name": "Orus",
+  "models": [
+   "gemini-3.1-flash-tts-preview",
+   "gemini-2.5-flash-preview-tts"
+  ],
+  "profile": "A calm, warm, precise voice. An engineer proud of the work, explaining it plainly. Unhurried, close to the microphone, never hyped.",
+  "direction": "Style: warm, confident, conversational, explaining to a colleague. Pace: unhurried with natural pauses between clauses, never rushed. Accent: American (General). Scene: a quiet studio, one voice speaking directly to one viewer.",
+  "context": "Narration for a 60-second product film about the new web preview in WaveMaker's React Native studio. The voice explains why each moment matters; it never reads the on-screen text."
+ },
+ "vo": [
+  {
+   "id": "all",
+   "at": 0,
+   "text": "[warm] You press preview. [PAUSE=1.2s] A small app bundles about twenty-seven hundred modules. Only twenty-six of them are your code. [PAUSE=1.2s] In the old preview, every project installed its own copy of the same libraries, over two gigabytes each, and packed them into one big bundle. [PAUSE=1.2s] All of it runs in one shared container. Two and a half gigabytes, for up to ten developers. And those installs pushed memory right to the limit. [PAUSE=1.2s] So the new preview flips it around. Build only what's yours. [PAUSE=1.2s] Everything WaveMaker ships is the same for every app. [PAUSE=1.2s] So it's installed once per container. The first build pays for it, and every project after that simply links to it. [PAUSE=1.2s] Even a full Rebuild Preview keeps it. And when WaveMaker updates, a fresh copy is installed, and the old one is cleaned up. [PAUSE=1.2s] If the shared install already has everything your app needs, N P M is skipped. It only runs when your app needs more. [PAUSE=1.2s] The app itself is cut into layers, by how often they change. [PAUSE=1.2s] When you edit a page, only the last two layers are rebuilt. [PAUSE=1.2s] Library code is transformed once, and shared. On the same project, that took a cold build from ninety-seven seconds to under thirteen, with almost half the memory. [PAUSE=1.2s] And an edit walks about a hundred and sixty modules, instead of twenty-seven hundred. [PAUSE=1.2s] Code generation got faster too. From thirty seconds, to ten. [PAUSE=1.2s] Change a button, and the build takes about two seconds. The patch lands in the open preview in a third of a second, without reloading the page. [PAUSE=1.2s] And the preview tells you when it's ready. [PAUSE=1.2s] Every cache is keyed by a fingerprint of its inputs. When an input changes, the key changes, and that cache is rebuilt. [PAUSE=1.2s] And your browser only downloads the pieces that actually changed. [PAUSE=1.2s] Guards keep each build inside its memory budget, stop builds that get stuck, and let other projects keep building. [PAUSE=1.2s] For very large apps, you can switch on page mode, and preview builds only the pages you're working on. [PAUSE=1.2s] Open another page, and it's built when you get there. [PAUSE=1.2s] A clean preview of one large app took twenty-one minutes. With page mode, we expect one to two. [PAUSE=1.2s] The new preview is on by default, and it builds all your pages together. One setting switches to page by page. Or keep a set of pages always built, and let the rest follow page by page. And one line takes you back to the classic builder. [PAUSE=1.2s] The new preview. Build only what's yours.",
+   "note": "One continuous narration. Keep the SAME warm, steady, gently upbeat tone and the same pace from the first sentence to the last; do not slow down or drop in energy towards the end. Leave a clear pause between sentences."
+  }
+ ],
+ "mix": {
+  "loudness": -14,
+  "duck_db": -13,
+  "music_gain": 0.3,
+  "sfx_gain": 0.8,
+  "vo": [
+   {
+    "src": "h00",
+    "from": 0.0,
+    "to": 2.37,
+    "at": 6.4
+   },
+   {
+    "src": "h01",
+    "from": 0.0,
+    "to": 7.52,
+    "at": 9.67
+   },
+   {
+    "src": "h02",
+    "from": 0.0,
+    "to": 11.06,
+    "at": 18.09
+   },
+   {
+    "src": "h03",
+    "from": 0.0,
+    "to": 10.14,
+    "at": 30.05
+   },
+   {
+    "src": "h04",
+    "from": 0.0,
+    "to": 5.82,
+    "at": 42.29
+   },
+   {
+    "src": "h05",
+    "from": 0.0,
+    "to": 3.71,
+    "at": 49.01
+   },
+   {
+    "src": "h06",
+    "from": 0.0,
+    "to": 7.88,
+    "at": 53.62
+   },
+   {
+    "src": "h07",
+    "from": 0.0,
+    "to": 9.0,
+    "at": 62.4
+   },
+   {
+    "src": "h08",
+    "from": 0.0,
+    "to": 8.85,
+    "at": 72.3
+   },
+   {
+    "src": "h09",
+    "from": 0.0,
+    "to": 4.72,
+    "at": 84.25
+   },
+   {
+    "src": "h10",
+    "from": 0.0,
+    "to": 4.62,
+    "at": 89.87
+   },
+   {
+    "src": "h11",
+    "from": 0.0,
+    "to": 11.6,
+    "at": 95.39
+   },
+   {
+    "src": "h12",
+    "from": 0.0,
+    "to": 5.47,
+    "at": 107.89
+   },
+   {
+    "src": "h13",
+    "from": 0.0,
+    "to": 4.67,
+    "at": 114.26
+   },
+   {
+    "src": "h14",
+    "from": 0.0,
+    "to": 9.59,
+    "at": 122.03
+   },
+   {
+    "src": "h15",
+    "from": 0.0,
+    "to": 2.96,
+    "at": 132.52
+   },
+   {
+    "src": "h16",
+    "from": 0.0,
+    "to": 8.46,
+    "at": 138.58
+   },
+   {
+    "src": "h17",
+    "from": 0.0,
+    "to": 4.3,
+    "at": 147.94
+   },
+   {
+    "src": "h18",
+    "from": 0.0,
+    "to": 7.31,
+    "at": 153.14
+   },
+   {
+    "src": "h19",
+    "from": 0.0,
+    "to": 7.16,
+    "at": 163.55
+   },
+   {
+    "src": "h20",
+    "from": 0.0,
+    "to": 3.07,
+    "at": 171.61
+   },
+   {
+    "src": "h21",
+    "from": 0.0,
+    "to": 7.3,
+    "at": 175.58
+   },
+   {
+    "src": "h22",
+    "from": 0.0,
+    "to": 16.71,
+    "at": 185.98
+   },
+   {
+    "src": "h23",
+    "from": 0.0,
+    "to": 3.58,
+    "at": 203.59
+   }
+  ],
+  "music": {
+   "source": "file",
+   "path": "audio/music-kit.wav"
+  },
+  "sfx": [
+   {
+    "type": "chime",
+    "at": 0.5,
+    "notes": [
+     "A5",
+     "E6",
+     "A6"
+    ],
+    "dur": 2.2,
+    "gain": 0.4
+   },
+   {
+    "type": "hit",
+    "at": 2.1,
+    "gain": 0.5
+   },
+   {
+    "type": "snap",
+    "at": 7.44,
+    "gain": 0.35
+   },
+   {
+    "type": "keys",
+    "at": 9.67,
+    "dur": 3.2,
+    "gain": 0.18
+   },
+   {
+    "type": "hit",
+    "at": 14.71,
+    "gain": 0.4
+   },
+   {
+    "type": "riser",
+    "at": 40.09,
+    "dur": 1.2,
+    "f0": 160,
+    "f1": 900,
+    "gain": 0.24
+   },
+   {
+    "type": "hit",
+    "at": 41.29,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "at": 41.29,
+    "dur": 1.1,
+    "lo": 300,
+    "hi": 2500,
+    "gain": 0.25
+   },
+   {
+    "type": "pluck",
+    "at": 57.7,
+    "note": "E6",
+    "gain": 0.16
+   },
+   {
+    "type": "pluck",
+    "at": 58.25,
+    "note": "G6",
+    "gain": 0.16
+   },
+   {
+    "type": "pluck",
+    "at": 58.8,
+    "note": "A6",
+    "gain": 0.16
+   },
+   {
+    "type": "pluck",
+    "at": 59.35,
+    "note": "C7",
+    "gain": 0.16
+   },
+   {
+    "type": "whoosh",
+    "at": 3.9,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 4.3,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "at": 81.75,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 82.15,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "at": 119.53,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 119.93,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "at": 136.08,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 136.48,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "at": 161.05,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 161.45,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "at": 183.48,
+    "dur": 0.6,
+    "lo": 500,
+    "hi": 3200,
+    "gain": 0.2
+   },
+   {
+    "type": "thump",
+    "at": 183.88,
+    "gain": 0.45
+   },
+   {
+    "type": "thump",
+    "at": 19.13,
+    "gain": 0.5
+   },
+   {
+    "type": "thump",
+    "at": 19.73,
+    "gain": 0.5
+   },
+   {
+    "type": "thump",
+    "at": 20.33,
+    "gain": 0.5
+   },
+   {
+    "type": "hit",
+    "at": 26.02,
+    "gain": 0.5
+   },
+   {
+    "type": "pluck",
+    "at": 33.58,
+    "note": "E6",
+    "gain": 0.12,
+    "pan": -0.4
+   },
+   {
+    "type": "pluck",
+    "at": 33.71,
+    "note": "G6",
+    "gain": 0.12,
+    "pan": -0.4
+   },
+   {
+    "type": "pluck",
+    "at": 33.83,
+    "note": "A6",
+    "gain": 0.12,
+    "pan": -0.4
+   },
+   {
+    "type": "pluck",
+    "at": 33.96,
+    "note": "C7",
+    "gain": 0.12,
+    "pan": -0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.08,
+    "note": "E7",
+    "gain": 0.12,
+    "pan": -0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.21,
+    "note": "E6",
+    "gain": 0.12,
+    "pan": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.33,
+    "note": "G6",
+    "gain": 0.12,
+    "pan": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.46,
+    "note": "A6",
+    "gain": 0.12,
+    "pan": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.58,
+    "note": "C7",
+    "gain": 0.12,
+    "pan": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 34.71,
+    "note": "E7",
+    "gain": 0.12,
+    "pan": 0.4
+   },
+   {
+    "type": "riser",
+    "at": 37.28,
+    "dur": 2.2,
+    "f0": 120,
+    "f1": 600,
+    "gain": 0.18
+   },
+   {
+    "type": "snap",
+    "at": 63.35,
+    "gain": 0.35
+   },
+   {
+    "type": "snap",
+    "at": 64.12,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "at": 64.35,
+    "dur": 0.5,
+    "lo": 600,
+    "hi": 3500,
+    "gain": 0.22
+   },
+   {
+    "type": "hit",
+    "at": 67.23,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "at": 67.28,
+    "dur": 0.7,
+    "lo": 400,
+    "hi": 2500,
+    "gain": 0.2
+   },
+   {
+    "type": "pluck",
+    "at": 73.26,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 73.74,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 74.22,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 74.69,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 75.17,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 75.64,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "hit",
+    "at": 76.15,
+    "gain": 0.5
+   },
+   {
+    "type": "keys",
+    "at": 79.27,
+    "dur": 1.1,
+    "gain": 0.15
+   },
+   {
+    "type": "thump",
+    "at": 80.8,
+    "gain": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 85.03,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 85.47,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 85.91,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 86.36,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 86.79,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 87.23,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 87.67,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "pluck",
+    "at": 88.11,
+    "note": "A6",
+    "gain": 0.1
+   },
+   {
+    "type": "hit",
+    "at": 91.0,
+    "gain": 0.5
+   },
+   {
+    "type": "thump",
+    "at": 92.02,
+    "gain": 0.4
+   },
+   {
+    "type": "thump",
+    "at": 92.24,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "at": 98.8,
+    "dur": 0.6,
+    "gain": 0.2,
+    "lo": 500,
+    "hi": 3000
+   },
+   {
+    "type": "hit",
+    "at": 100.14,
+    "gain": 0.45
+   },
+   {
+    "type": "thump",
+    "at": 103.31,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "at": 104.52,
+    "dur": 0.6,
+    "gain": 0.2,
+    "lo": 500,
+    "hi": 3000
+   },
+   {
+    "type": "whoosh",
+    "at": 108.28,
+    "dur": 1.6,
+    "lo": 300,
+    "hi": 1800,
+    "gain": 0.18
+   },
+   {
+    "type": "hit",
+    "at": 109.85,
+    "gain": 0.35
+   },
+   {
+    "type": "whoosh",
+    "at": 111.09,
+    "dur": 1.1,
+    "lo": 300,
+    "hi": 1500,
+    "gain": 0.15
+   },
+   {
+    "type": "whoosh",
+    "at": 116.52,
+    "dur": 0.6,
+    "lo": 600,
+    "hi": 3500,
+    "gain": 0.22
+   },
+   {
+    "type": "hit",
+    "at": 117.94,
+    "gain": 0.4
+   },
+   {
+    "type": "snap",
+    "at": 122.84,
+    "gain": 0.35
+   },
+   {
+    "type": "keys",
+    "at": 123.19,
+    "dur": 2.0,
+    "gain": 0.12
+   },
+   {
+    "type": "whoosh",
+    "at": 125.86,
+    "dur": 0.35,
+    "lo": 900,
+    "hi": 4500,
+    "gain": 0.25
+   },
+   {
+    "type": "pluck",
+    "at": 126.21,
+    "note": "A6",
+    "gain": 0.25
+   },
+   {
+    "type": "chime",
+    "at": 133.92,
+    "notes": [
+     "E6",
+     "A6"
+    ],
+    "dur": 1.2,
+    "gain": 0.3
+   },
+   {
+    "type": "pluck",
+    "at": 139.35,
+    "note": "C6",
+    "gain": 0.14
+   },
+   {
+    "type": "snap",
+    "at": 142.13,
+    "gain": 0.3
+   },
+   {
+    "type": "hit",
+    "at": 143.56,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "at": 144.17,
+    "dur": 0.6,
+    "gain": 0.2,
+    "lo": 400,
+    "hi": 2500
+   },
+   {
+    "type": "thump",
+    "at": 144.5,
+    "gain": 0.4
+   },
+   {
+    "type": "pluck",
+    "at": 148.47,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 148.74,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 149.0,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "whoosh",
+    "at": 149.43,
+    "dur": 0.9,
+    "lo": 700,
+    "hi": 4000,
+    "gain": 0.2
+   },
+   {
+    "type": "whoosh",
+    "at": 149.86,
+    "dur": 0.9,
+    "lo": 700,
+    "hi": 4000,
+    "gain": 0.2
+   },
+   {
+    "type": "whoosh",
+    "at": 156.8,
+    "dur": 0.7,
+    "lo": 500,
+    "hi": 3000,
+    "gain": 0.25
+   },
+   {
+    "type": "thump",
+    "at": 157.99,
+    "gain": 0.4
+   },
+   {
+    "type": "snap",
+    "at": 165.82,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "at": 165.94,
+    "dur": 1.0,
+    "lo": 300,
+    "hi": 2000,
+    "gain": 0.18
+   },
+   {
+    "type": "pluck",
+    "at": 167.07,
+    "note": "E6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 167.22,
+    "note": "G6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 167.38,
+    "note": "A6",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 167.53,
+    "note": "C7",
+    "gain": 0.12
+   },
+   {
+    "type": "pluck",
+    "at": 167.68,
+    "note": "E7",
+    "gain": 0.12
+   },
+   {
+    "type": "snap",
+    "at": 172.2,
+    "gain": 0.35
+   },
+   {
+    "type": "pluck",
+    "at": 173.48,
+    "note": "A6",
+    "gain": 0.22
+   },
+   {
+    "type": "clock",
+    "at": 176.25,
+    "gain": 0.25
+   },
+   {
+    "type": "clock",
+    "at": 177.15,
+    "gain": 0.25
+   },
+   {
+    "type": "clock",
+    "at": 178.05,
+    "gain": 0.25
+   },
+   {
+    "type": "hit",
+    "at": 179.98,
+    "gain": 0.45
+   },
+   {
+    "type": "snap",
+    "at": 186.22,
+    "gain": 0.3
+   },
+   {
+    "type": "pluck",
+    "at": 186.63,
+    "note": "E6",
+    "gain": 0.15
+   },
+   {
+    "type": "snap",
+    "at": 190.86,
+    "gain": 0.3
+   },
+   {
+    "type": "pluck",
+    "at": 191.27,
+    "note": "G6",
+    "gain": 0.15
+   },
+   {
+    "type": "snap",
+    "at": 193.58,
+    "gain": 0.3
+   },
+   {
+    "type": "pluck",
+    "at": 193.99,
+    "note": "A6",
+    "gain": 0.15
+   },
+   {
+    "type": "snap",
+    "at": 199.04,
+    "gain": 0.3
+   },
+   {
+    "type": "pluck",
+    "at": 199.45,
+    "note": "C7",
+    "gain": 0.15
+   },
+   {
+    "type": "chime",
+    "at": 203.49,
+    "notes": [
+     "A5",
+     "E6",
+     "A6",
+     "C7"
+    ],
+    "dur": 3.0,
+    "gain": 0.45
+   }
+  ]
+ }
+}

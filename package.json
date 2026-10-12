@@ -1,0 +1,14 @@
+{
+  "name": "wm-film-kit",
+  "private": true,
+  "type": "module",
+  "description": "Code-driven motion films for WaveMaker: HTML motion engine, deterministic render, QA probe, voice and speech-first mix tools, and the playbook that keeps quality consistent.",
+  "scripts": {
+    "doctor": "bash tools/doctor.sh",
+    "qa": "node tools/qa-probe.mjs",
+    "record": "node tools/record.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

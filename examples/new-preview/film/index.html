@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>New Preview v6</title>
+<style>
+  @font-face { font-family: 'Manrope'; font-weight: 500; src: url(../../../assets/fonts/Manrope-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Manrope'; font-weight: 600; src: url(../../../assets/fonts/Manrope-600.woff2) format('woff2'); }
+  @font-face { font-family: 'Manrope'; font-weight: 700; src: url(../../../assets/fonts/Manrope-700.woff2) format('woff2'); }
+  @font-face { font-family: 'Manrope'; font-weight: 800; src: url(../../../assets/fonts/Manrope-800.woff2) format('woff2'); }
+  :root { --night: #0b1422; --light: #f3f7fc; --ink: #0f1b2b; --ink-2: #4b5b70; --paper: #ffffff;
+          --wm1: #1794EF; --wm2: #2A73CA; --wm3: #45AAF4; --wm4: #097FD5; --blue: #1794EF; --green: #14b37d; --red: #ef4f5a; --amber: #f0a020;
+          --snow: #eef4fb; --accent: #1794EF; --st-head: #2c2c2c; --st-body: #292929; --st-menu: #191919; --st-text: #bfbfbf; --st-line: #3a3a3a; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; background: var(--night); transform-origin: 0 0;
+           font-family: 'Manrope', sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+  .scene, .layer { position: absolute; inset: 0; overflow: hidden; }
+  .abs { position: absolute; left: 0; top: 0; transform-origin: 50% 50%; box-sizing: border-box; }
+  .display { font-weight: 800; letter-spacing: -0.035em; line-height: 1; white-space: nowrap; }
+  .line { position: absolute; overflow: visible; padding: 0.1em 0.04em 0.3em; margin: -0.1em -0.04em -0.1em; white-space: nowrap; font-weight: 800; letter-spacing: -0.035em; line-height: 1; }
+  .word { display: inline-block; }
+  @font-face { font-family: 'Material Symbols Rounded'; font-style: normal; font-weight: 100 700; src: url(../../../assets/fonts/MaterialSymbolsRounded.woff2) format('woff2'); }
+  .ic { font-family: 'Material Symbols Rounded'; font-weight: 600; font-style: normal; line-height: 1; letter-spacing: 0; text-transform: none; white-space: nowrap; direction: ltr; font-feature-settings: 'liga'; font-variation-settings: 'FILL' 1, 'wght' 600, 'GRAD' 0, 'opsz' 40; display: inline-block; vertical-align: middle; }
+  .stat:empty { display: none !important; }
+  .mono { font-family: 'Menlo', ui-monospace, monospace; }
+  .glow { border-radius: 50%; }
+  .slab { border-radius: 999px; }
+  .vignette { position: absolute; inset: 0; pointer-events: none; }
+  .card { border-radius: 26px; background: var(--paper); color: var(--ink); box-shadow: 0 2px 6px rgba(20,28,38,.06), 0 30px 60px -30px rgba(20,28,38,.35); }
+  .dcard { border-radius: 26px; background: #16202b; color: var(--snow); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); border: 1px solid rgba(255,255,255,.06); }
+  .chip { display: flex; align-items: center; gap: 16px; padding: 0 30px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+  .tag { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  .lay { border-radius: 22px; color: #fff; display: flex; flex-direction: column; justify-content: center; padding: 0 30px; overflow: hidden; white-space: nowrap; }
+  .lay b { font-size: 46px; font-weight: 800; letter-spacing: -.02em; }
+  .lay span { font-size: 28px; font-weight: 600; opacity: .85; }
+  .cell { border-radius: 6px; }
+  .st { background: var(--st-body); color: var(--st-text); font-family: 'Manrope', sans-serif; }
+  .card2 { border-radius: 24px; background: #fff; color: var(--ink); box-shadow: 0 2px 6px rgba(15,27,43,.06), 0 30px 60px -30px rgba(15,27,43,.35); }
+  .dk { border-radius: 24px; background: #142338; color: var(--snow); border: 1px solid rgba(120,170,230,.18); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); }
+  .big { font-weight: 800; letter-spacing: -0.04em; line-height: .95; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="../../../tools/lib/motion.js"></script>
+<script src="data.js"></script>
+<script src="../../../tools/engine/core.js"></script>
+<script src="../../../tools/engine/type.js"></script>
+<script src="film-core.js"></script>
+<script>(function () { var q = new URLSearchParams(location.search), only = q.get("shots"); var files = q.has("shots") ? ["kept"].concat(only ? only.split(",") : []) : window.SHOT_FILES; files.forEach(function (f) { document.write("<script src=\"shots/" + f + ".js\"><\/script>"); }); })();</script>
+<script src="wire.js"></script>
+</body>
+</html>

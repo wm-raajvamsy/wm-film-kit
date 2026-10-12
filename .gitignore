@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+.env
+.DS_Store
+__pycache__/
+
+# render + review output (regenerable, very large)
+**/frames-*/
+**/stills-*/
+**/review/
+**/out/
+**/audio/
+**/.base/
+*.mp4
+*.mov
+render.log

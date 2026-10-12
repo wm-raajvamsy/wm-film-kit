@@ -1,0 +1,61 @@
+{
+ "duration": 211.87,
+ "bpm": 90,
+ "fps": 60,
+ "formats": [
+  "16x9",
+  "9x16"
+ ],
+ "marks": {},
+ "music": {
+  "chords": [
+   "Am",
+   "F",
+   "C",
+   "G"
+  ],
+  "seed": 7,
+  "accents": [
+   61.95,
+   305.38
+  ],
+  "sections": [
+   {
+    "at": 0.0,
+    "kind": "dark"
+   },
+   {
+    "at": 55.77,
+    "kind": "build"
+   },
+   {
+    "at": 61.95,
+    "kind": "intro"
+   },
+   {
+    "at": 123.03,
+    "kind": "full"
+   },
+   {
+    "at": 179.71,
+    "kind": "intro"
+   },
+   {
+    "at": 204.6,
+    "kind": "dark"
+   },
+   {
+    "at": 242.05,
+    "kind": "intro"
+   },
+   {
+    "at": 275.7,
+    "kind": "full"
+   },
+   {
+    "at": 305.38,
+    "kind": "outro"
+   }
+  ]
+ }
+}
